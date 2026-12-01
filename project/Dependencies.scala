@@ -20,7 +20,7 @@ object Dependencies {
     val akkaBusl    = "2.8.5"
     val alpakkaBusl = "6.0.2"
 
-    val flink = "2.3.0"
+    val flink = "2.3.1"
 
     val spark              = "3.5.1" // Connector 3.5.1 targets it
     val sparkCassandraConn = "3.5.1"
