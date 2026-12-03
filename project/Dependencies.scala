@@ -27,7 +27,7 @@ object Dependencies {
 
     val monix = "3.4.1"
 
-    val pekkoConnector = "1.3.0"
+    val pekkoConnector = "2.0.0"
     val pekkoTestKit   = "1.7.1"
 
     val zio               = "2.1.26"
